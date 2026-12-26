@@ -1,0 +1,5 @@
+{
+ "objectives_measures": {"note": "table with the objective values of the two-job example in the section 'General calculation of a schedule's objective value'"},
+ "solver_tips": {"note": "optimal schedule; the first feasible schedule depends on the solver and is only checked to be no better"},
+ "project_scheduling": {"note": "both sides use the first 26 of the 92 tasks of j9041_6.sm, because the full instance cannot be solved to optimality (the notebook stops after 5 seconds)"}
+}

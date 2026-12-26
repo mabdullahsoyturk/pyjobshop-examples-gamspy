@@ -1,0 +1,152 @@
+{
+ "models/breaks_basic.py": {
+  "source": "examples/breaks.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 8.0
+  }
+ },
+ "models/breaks_interrupted.py": {
+  "source": "examples/breaks.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 7.0
+  }
+ },
+ "models/breaks_operator_availability.py": {
+  "source": "examples/breaks.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 23.0
+  }
+ },
+ "models/flexible_job_shop.py": {
+  "source": "examples/flexible_job_shop.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 6.0
+  }
+ },
+ "models/hybrid_flow_shop.py": {
+  "source": "examples/hybrid_flow_shop.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 51.0
+  }
+ },
+ "models/hybrid_flow_shop_transportation.py": {
+  "source": "examples/hybrid_flow_shop.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 51.0
+  }
+ },
+ "models/objectives_job_weights.py": {
+  "source": "examples/objectives.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 2.0
+  }
+ },
+ "models/objectives_measures.py": {
+  "source": "examples/objectives.ipynb",
+  "kind": "published",
+  "note": "table with the objective values of the two-job example in the section 'General calculation of a schedule's objective value'",
+  "expected": {
+   "makespan": 4,
+   "tardy_jobs": 3,
+   "total_flow_time": 11,
+   "total_tardiness": 3,
+   "total_earliness": 2,
+   "max_tardiness": 3,
+   "total_setup_time": 0
+  }
+ },
+ "models/objectives_weighted_sum.py": {
+  "source": "examples/objectives.ipynb",
+  "kind": "executed",
+  "expected": {
+   "makespan": {
+    "objective": 2.0
+   },
+   "total_tardiness": {
+    "objective": 0.0
+   },
+   "weighted_sum": {
+    "objective": 4.0
+   }
+  }
+ },
+ "models/optional_tasks_basic.py": {
+  "source": "examples/optional_tasks.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 2.0
+  }
+ },
+ "models/optional_tasks_if_then.py": {
+  "source": "examples/optional_tasks.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 6.0
+  }
+ },
+ "models/permutation_flow_shop.py": {
+  "source": "examples/permutation_flow_shop.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 769.0
+  }
+ },
+ "models/permutation_flow_shop_blocking.py": {
+  "source": "examples/permutation_flow_shop.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 791.0
+  }
+ },
+ "models/permutation_flow_shop_no_wait.py": {
+  "source": "examples/permutation_flow_shop.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 850.0
+  }
+ },
+ "models/project_scheduling.py": {
+  "source": "examples/resource_constrained_project_scheduling.ipynb",
+  "kind": "executed",
+  "note": "both sides use the first 26 of the 92 tasks of j9041_6.sm, because the full instance cannot be solved to optimality (the notebook stops after 5 seconds)",
+  "expected": {
+   "objective": 43.0
+  }
+ },
+ "models/project_scheduling_multi_mode.py": {
+  "source": "examples/resource_constrained_project_scheduling.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 54.0
+  }
+ },
+ "models/sequence_dependent_setup_times.py": {
+  "source": "examples/sequence_dependent_setup_times.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 13.0
+  }
+ },
+ "models/simple_example.py": {
+  "source": "examples/simple_example.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 10.0
+  }
+ },
+ "models/solver_tips.py": {
+  "source": "examples/solver_tips.ipynb",
+  "kind": "executed",
+  "note": "optimal schedule; the first feasible schedule depends on the solver and is only checked to be no better",
+  "expected": {
+   "objective": 5.0
+  }
+ }
+}
